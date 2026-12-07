@@ -4,12 +4,21 @@
     box-sizing: border-box;
 }
 
-body {
+ body {
     display: flex;
     flex-direction: column;
-  min-height: 100vh;
+     min-height: 100vh;
 
-}
+} 
+
+/* .header {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+} */
+
 
 .header,.footer {
 
@@ -19,18 +28,20 @@ body {
 
 img {
 
-    width: 300px;
-    height: 300px;
+    width: 250px;
+    height: 250px;
     flex-shrink: 0;
 }
 
-.navbar {
+
+
+ .navbar {
 
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-around;
     margin-bottom: 8px;
-}
+} 
 
 .container {
     display: flex;
@@ -44,4 +55,66 @@ img {
   
     display: flex; 
     margin-top: auto;
+    justify-content: center;
+}
+
+ .maintext {
+
+    display: flex;
+    justify-content:space-evenly;
+    flex: 1;
+    
+    
+} 
+
+.button {
+    width: 100px;
+    height: auto;
+    flex-shrink: 0;
+    border-radius: 15px;
+    background-color: #3882F6;
+}
+
+ .container2 {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap:16px;
+   
+} 
+
+
+
+/* .signup {
+
+    background-color: #3882F6;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+} */
+
+
+/* .header-container {
+
+    margin: 0 auto;
+} */
+
+.heading {
+
+    text-align: center;
+
+}
+
+.container3 {
+
+    display: flex;
+    margin-bottom: auto;
+}
+
+.thor {
+
+    background-color: gray;
+    display: flex;
 }
